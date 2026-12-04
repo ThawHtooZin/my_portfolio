@@ -3,7 +3,7 @@ import {
   motion,
   AnimatePresence,
 } from 'framer-motion'
-import cuteguy from '../assets/cuteguy.png'
+import tommy from '../assets/tommy.jpg'
 import SectionBackground from './ui/SectionBackground'
 import GlassCard from './ui/GlassCard'
 import { glowFromAccent, SKILL_GLOW } from './ui/glassGlow'
@@ -98,7 +98,7 @@ function ProfileCard() {
       <GlassCard className="overflow-hidden" tone="light" glow="glass-glow-gold">
         <div className="relative p-6 lg:p-8 flex flex-col items-center justify-center min-h-[340px]">
           <motion.img
-            src={cuteguy}
+            src={tommy}
             alt="Thaw Htoo Zin"
             className="relative w-full max-w-[260px] border border-[rgba(184,146,74,0.35)] shadow-[0_8px_32px_rgba(28,27,24,0.12)]"
             whileHover={{ scale: 1.02 }}
