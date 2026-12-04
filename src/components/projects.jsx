@@ -27,6 +27,15 @@ const projects = [
     category: 'web',
     accent: 'from-violet-500 via-purple-500 to-indigo-600',
     featured: true,
+    role: 'Software Developer',
+    responsibilities: [
+      'Developed the complete web and mobile product ecosystem and built the frontend using React.',
+      'Built the backend dashboard and developed and integrated the required APIs.',
+      'Built the Flutter mobile application for Android and iOS.',
+      'Configured AWS services, including S3 storage, and learned and applied AWS server deployment practices.',
+      'Set up and maintained the CI/CD pipeline; supported Google Play Store deployment and prepared the application for Apple App Store submission, which was later canceled.',
+      'Collaborated with one UI/UX designer and one junior developer.',
+    ],
   },
   {
     title: 'The Scent Lab',
@@ -38,6 +47,15 @@ const projects = [
     github: 'https://github.com/ThawHtooZin/scent-lab',
     category: 'web',
     accent: 'from-amber-300 via-yellow-500 to-orange-400',
+    role: 'Business Startup Co-founder and Software Developer',
+    responsibilities: [
+      'Built the complete website and its core features.',
+      'Participated in the overall management of the business startup.',
+      'Managed and contributed to financial planning and business-related operations.',
+      'Helped coordinate logistics and marketing activities.',
+      'Collaborated with a five-person team during the first-year school project.',
+      'Developed practical knowledge of business operations and management.',
+    ],
   },
   {
     title: 'Team Nous',
@@ -49,6 +67,13 @@ const projects = [
     github: 'https://github.com/ThawHtooZin/teamnous_web',
     category: 'education',
     accent: 'from-sky-400 via-blue-500 to-indigo-600',
+    role: 'Software Developer',
+    responsibilities: [
+      'Built the complete website with support from AI-assisted development tools.',
+      'Contributed to communication and collaboration across an international project team, working with one partner from Myanmar and three Southeast Asian team members.',
+      'Participated in project idea development, planning, processing, and management.',
+      'Presented project concepts and progress to the team and stakeholders.',
+    ],
   },
   {
     title: 'Khaing Zin Kyaw Ecommerce',
@@ -60,6 +85,12 @@ const projects = [
     github: 'https://github.com/ThawHtooZin/kzk_ecommerce',
     category: 'web',
     accent: 'from-yellow-400 via-amber-500 to-orange-600',
+    role: 'Software Developer',
+    responsibilities: [
+      'Built the complete ecommerce website with support from AI-assisted development tools.',
+      'Developed the project as a solo developer.',
+      'Created a prototype for a closed business project.',
+    ],
   },
   {
     title: 'Digital Genius E-Library App',
@@ -74,6 +105,14 @@ const projects = [
     appstore: '',
     category: 'mobile',
     accent: 'from-cyan-400 via-blue-500 to-violet-600',
+    role: 'Software Developer',
+    responsibilities: [
+      'Developed the complete mobile application and took responsibility for its overall development process.',
+      'Built the application using Flutter while learning and applying the framework in practice.',
+      'Used AI agents as development assistants throughout the project.',
+      'Implemented the application structure, features, and core functionality.',
+      'Worked with one UI/UX designer and one junior developer, the same team structure as the Digital Genius Web project.',
+    ],
   },
   {
     title: 'BEHS 3 Bahan (YMBA)',
@@ -85,6 +124,13 @@ const projects = [
     github: '',
     category: 'community',
     accent: 'from-emerald-400 via-green-500 to-teal-600',
+    role: 'Software Developer',
+    responsibilities: [
+      'Built and maintained the complete project as a solo developer.',
+      'Designed the application and its user-facing experience.',
+      'Developed the database structure and handled information processing.',
+      'Organized and processed teacher-related information for the school.',
+    ],
   },
   {
     title: 'ProTechMM Learning Website',
@@ -96,6 +142,14 @@ const projects = [
     github: '',
     category: 'web',
     accent: 'from-orange-400 via-amber-500 to-yellow-500',
+    role: 'Software Developer and Senior Developer',
+    responsibilities: [
+      'Built the complete learning website.',
+      'Developed and organized the online lessons.',
+      'Helped transform the teaching business from primarily in-person instruction into video-based online learning.',
+      'Worked as the senior developer while collaborating with one junior developer.',
+      'Supported the technical direction and development of the project.',
+    ],
   },
   {
     title: 'Shwe Phone Hein Agency',
@@ -107,6 +161,12 @@ const projects = [
     github: 'https://github.com/ThawHtooZin/SBH/',
     category: 'web',
     accent: 'from-rose-400 via-pink-500 to-fuchsia-600',
+    role: 'Software Developer',
+    responsibilities: [
+      'Built the complete informational website as a solo developer.',
+      'Designed the website structure and user-facing experience.',
+      'Organized and presented the agency’s information in a clear online format.',
+    ],
   },
   {
     title: 'Asoka Buddhist Studies',
@@ -118,6 +178,13 @@ const projects = [
     github: 'https://github.com/ThawHtooZin/asoka',
     category: 'web',
     accent: 'from-amber-300 via-yellow-400 to-orange-500',
+    role: 'Software Developer',
+    responsibilities: [
+      'Built and maintained the complete web application as a solo developer.',
+      'Designed and implemented the application structure and core features.',
+      'Implemented the video-streaming functionality for the learning platform.',
+      'Maintained the application and supported its educational use.',
+    ],
   },
 ]
 
@@ -342,6 +409,18 @@ function ProjectModal({ project, onClose }) {
                 ))}
               </div>
             </div>
+
+            <section className="mb-8">
+              <p className="heritage-eyebrow mb-3 !text-[0.65rem]">My Responsibilities</p>
+              <p className="text-sm text-[#d4b978] mb-3">
+                <span className="text-[#9a958a]">Role:</span> {project.role}
+              </p>
+              <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#c9c4b8] marker:text-[#b8924a]">
+                {project.responsibilities.map((responsibility) => (
+                  <li key={responsibility}>{responsibility}</li>
+                ))}
+              </ul>
+            </section>
 
             <div className="flex flex-wrap gap-3 pt-2">
               {project.maintenance ? (
